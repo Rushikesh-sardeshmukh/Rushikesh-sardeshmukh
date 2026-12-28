@@ -113,8 +113,8 @@ A college-based Lost & Found management system designed to help students report 
 
 I'm always interested in connecting with developers, learning new technologies and exploring opportunities in software development.
 
-- 💼 LinkedIn: YOUR_LINKEDIN_URL
-- 💻 GitHub: https://github.com/Rushikesh-s440
+- 💼 LinkedIn: https://www.linkedin.com/in/rushikesh-sardeshmukh-741b53346
+- 💻 GitHub: https://github.com/Rushikesh-sardeshmukh
 
 ---
 
