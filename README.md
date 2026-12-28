@@ -5,12 +5,12 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/Rushikesh-s440.png?size=150" width="150" alt="Rushikesh's GitHub profile photo"/>
+  <img src="https://github.com/Rushikesh-sardeshmukh.png?size=150" width="150" alt="Rushikesh's GitHub profile photo"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/Rushikesh-sardeshmukh">
-    <img src="https://img.shields.io/badge/GitHub-Rushikesh--s440-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Rushikesh--sardeshmukh-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/rushikesh-sardeshmukh-741b53346">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
