@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rushikesh-s440">
+  <a href="https://github.com/Rushikesh-sardeshmukh">
     <img src="https://img.shields.io/badge/GitHub-Rushikesh--s440-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/rushikesh-sardeshmukh-741b53346">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
